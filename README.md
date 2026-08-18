@@ -1,3 +1,5 @@
+
+
 #### Android端的 Socks5代理 使用tun2socks实现
 
 
@@ -61,7 +63,7 @@
             proxyConfig.setPassword(password);
         }
         //路由 把目标ip的请求全部转到tun0网卡
-        proxyConfig.setRouters(new ArrayList<>());
+        proxyConfig.setRouters(new ArrayList<>(java.util.Arrays.asList("0.0.0.0/0")));
         //dns服务器地址
         proxyConfig.setDnsServerAddress("8.8.8.8");
         //dns服务器端口
